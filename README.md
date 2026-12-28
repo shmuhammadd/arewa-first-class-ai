@@ -12,7 +12,7 @@ Open `index.html` in a browser. The site is plain HTML, CSS and JavaScript with 
 |---|---|
 | A fellow's details | `data/cohort.js` |
 | A fellow's photo | Put the file in `img/fellows/`, then set `photo: 'img/fellows/name.jpg'` on that fellow in `data/cohort.js` |
-| Mentors, programme text, selection text | `index.html` |
+| Mentors and programme text | `index.html` |
 | Colours and layout | `style.css` |
 
 Boxes with a dashed border mark text that still has to be filled in: mentor affiliations and the contact email.
