@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arewa First Class in AI</title>
+<meta name="description" content="A free one-year online mentorship in AI and natural language processing for first-class graduates from Northern Nigeria.">
+<link rel="icon" href="img/logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-header">
+  <div class="wrap bar">
+    <a class="brand" href="#top">
+      <img src="img/logo.svg" alt="" width="28" height="28">
+      <span>Arewa First Class in AI</span>
+    </a>
+    <nav aria-label="Sections">
+      <a href="#cohort">Cohort</a>
+      <a href="#programme">Programme</a>
+      <a href="#mentors">Mentors</a>
+      <a href="#selection">Selection</a>
+      <a href="#apply">Apply</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <p class="kicker">Cohort one</p>
+    <h1>Arewa First Class in AI</h1>
+    <p class="lede">A free one-year online mentorship in AI and natural language processing for first-class graduates from Northern Nigeria.</p>
+    <p class="lede-2">We train them to become AI researchers and engineers, and we prepare each one to win a funded MSc or PhD place.</p>
+    <dl class="facts">
+      <div><dt>Length</dt><dd>48 weeks</dd></div>
+      <div><dt>Cost</dt><dd>Free</dd></div>
+      <div><dt>Where</dt><dd>Online</dd></div>
+      <div><dt>Time</dt><dd>12 hours a week</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="numbers" aria-labelledby="numbers-h">
+  <div class="wrap">
+    <h2 id="numbers-h">The first cohort in numbers</h2>
+    <div class="numbers-grid">
+      <dl class="figures">
+        <div><dd id="n-fellows">49</dd><dt>fellows</dt></div>
+        <div><dd id="n-states">15</dd><dt>states</dt></div>
+        <div><dd id="n-unis">23</dd><dt>universities</dt></div>
+        <div><dd id="n-women">7</dd><dt>women</dt></div>
+      </dl>
+      <div class="by-state">
+        <h3>Fellows by state of origin</h3>
+        <ol id="state-bars" class="bars"></ol>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cohort" aria-labelledby="cohort-h">
+  <div class="wrap">
+    <h2 id="cohort-h">The fellows</h2>
+    <p class="section-lede">Every fellow graduated with a First Class. The CGPA is on the 5-point scale unless the card says otherwise.</p>
+    <div class="controls">
+      <label class="search">
+        <span>Search by name, university or course</span>
+        <input type="search" id="q" autocomplete="off">
+      </label>
+      <label class="select">
+        <span>State</span>
+        <select id="state-filter"><option value="">All states</option></select>
+      </label>
+      <p id="count" class="count" aria-live="polite"></p>
+    </div>
+    <ul id="fellows" class="fellows"></ul>
+    <noscript><p>The list of fellows needs JavaScript to display.</p></noscript>
+  </div>
+</section>
+
+<section id="programme" aria-labelledby="programme-h">
+  <div class="wrap">
+    <h2 id="programme-h">The programme</h2>
+    <div class="two-col">
+      <div>
+        <p>The programme runs for 48 weeks. Fellows study about 12 hours a week, meet as a cohort for two hours each weekend, and work the rest of the time alone and in small pods.</p>
+        <p>Mentors choose the courses, books and papers, set the tasks and check what fellows hand in. The weekend meeting takes the hardest questions of the week and reviews real student work.</p>
+        <p>The programme charges nothing. Every course, tool and textbook it requires has a free route.</p>
+        <p><a href="https://shmuhammadd.github.io/northern-star-ai-guide/">Read the full handbook</a>, week by week.</p>
+      </div>
+      <div>
+        <h3>What each fellow has after 12 months</h3>
+        <ul class="plain">
+          <li>A tokeniser, a language model and a small GPT, each written from scratch.</li>
+          <li>One published result reproduced, with a report on where the numbers differ.</li>
+          <li>An annotated dataset with an agreement score.</li>
+          <li>A paper submitted to a workshop or a shared task.</li>
+          <li>A recorded talk and two written peer reviews.</li>
+          <li>A finished application pack: CV, statement of purpose and three briefed referees.</li>
+        </ul>
+      </div>
+    </div>
+
+    <h3 class="table-h">The year in five phases</h3>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="The year in five phases">
+      <table>
+        <thead>
+          <tr><th scope="col">Phase</th><th scope="col">Weeks</th><th scope="col">What fellows do</th><th scope="col">What they hand in</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">0. Groundwork</th><td>1–4</td><td>A data science track in Python. Git and GitHub. How to learn and how to keep a study habit.</td><td>Course statements, two posts, three book notes</td></tr>
+          <tr><th scope="row">1. Foundations and machine learning</th><td>5–12</td><td>Linear algebra, probability, gradient descent, evaluation, testing. LaTeX.</td><td>Three algorithms from scratch, one dataset analysis, two guided projects</td></tr>
+          <tr><th scope="row">2. Deep learning</th><td>13–24</td><td>Backpropagation, PyTorch, attention, transformers.</td><td>A small GPT and one reproduced result</td></tr>
+          <tr><th scope="row">3. The NLP core</th><td>25–36</td><td>Twelve NLP topics with a lab each week.</td><td>A phase project, a four-page report and an annotated dataset</td></tr>
+          <tr><th scope="row">4. Capstone</th><td>37–48</td><td>One NLP project, alone or in a pair.</td><td>A submitted paper, a recorded talk and an application pack</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="note">Each phase ends with a gate. A fellow passes the gate to enter the next phase.</p>
+  </div>
+</section>
+
+<section id="mentors" aria-labelledby="mentors-h">
+  <div class="wrap">
+    <h2 id="mentors-h">Founder and mentors</h2>
+    <ul class="mentors">
+      <li>
+        <div class="photo" role="img" aria-label="Photo of Shamsuddeen Hassan Muhammad to be added"><span>SHM</span></div>
+        <h3>Shamsuddeen Hassan Muhammad</h3>
+        <p class="role">Founder</p>
+        <p class="todo">Affiliation to be added</p>
+      </li>
+      <li>
+        <div class="photo" role="img" aria-label="Photo of Idris Abdulmumin to be added"><span>IA</span></div>
+        <h3>Idris Abdulmumin</h3>
+        <p class="role">Mentor</p>
+        <p class="todo">Affiliation to be added</p>
+      </li>
+      <li>
+        <div class="photo" role="img" aria-label="Photo of Ibrahim Said Ahmad to be added"><span>ISA</span></div>
+        <h3>Ibrahim Said Ahmad</h3>
+        <p class="role">Mentor</p>
+        <p class="todo">Affiliation to be added</p>
+      </li>
+      <li class="more">
+        <div class="photo empty" aria-hidden="true"></div>
+        <h3>More mentors</h3>
+        <p class="role">To be announced</p>
+      </li>
+    </ul>
+    <p class="note">From month 5 the programme plans one mentor for every five fellows.</p>
+  </div>
+</section>
+
+<section id="selection" aria-labelledby="selection-h">
+  <div class="wrap narrow">
+    <h2 id="selection-h">How we selected</h2>
+    <p>117 graduates applied. Each one uploaded a university transcript, statement of result or degree certificate.</p>
+    <p>We read every uploaded result twice, with the second reader blind to the first. A place went to applicants whose own university result shows a First Class: the class printed on it, or a final CGPA of 4.50 or above on the 5-point scale. A CGPA typed into the form did not count.</p>
+    <p>We then looked at the course. Most places went to graduates of computing and of closely related fields such as statistics, physics and electrical engineering.</p>
+    <p>49 graduates were offered a place in cohort one.</p>
+  </div>
+</section>
+
+<section id="apply" aria-labelledby="apply-h">
+  <div class="wrap narrow">
+    <h2 id="apply-h">Apply for the next cohort</h2>
+    <p>Applications for cohort two are not open yet. The date and the form will be posted here.</p>
+    <p>To apply you need a First Class degree, your transcript or statement of result, and a GitHub account. The handbook says what the programme asks of you in <a href="https://shmuhammadd.github.io/northern-star-ai-guide/chapters/admission">Getting in</a>.</p>
+    <p class="todo">Contact email to be added</p>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Arewa First Class in AI. Founded by Shamsuddeen Hassan Muhammad.</p>
+    <p><a href="https://shmuhammadd.github.io/northern-star-ai-guide/">Programme handbook</a></p>
+  </div>
+</footer>
+
+<script src="data/cohort.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
