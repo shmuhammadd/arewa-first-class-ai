@@ -32,6 +32,15 @@
     for (var k = 1; k <= 3; k++) if (near[k][1] > i || k === 1) links.push([i, near[k][1]]);
   });
 
+  // Signals: bright dots that travel along the links from point to point.
+  var next = pts.map(function () { return []; });
+  links.forEach(function (l) { next[l[0]].push(l[1]); next[l[1]].push(l[0]); });
+  var signals = [];
+  for (var n = 0; n < 46; n++) {
+    var from = Math.floor(Math.random() * pts.length);
+    signals.push({ a: from, b: next[from][0], p: Math.random(), v: 0.012 + Math.random() * 0.02 });
+  }
+
   var w = 0, h = 0, proj = pts.map(function () { return [0, 0, 0]; });
   function resize() {
     var d = Math.min(window.devicePixelRatio || 1, 2);
@@ -40,10 +49,20 @@
     ctx.setTransform(d, 0, 0, d, 0, 0);
   }
 
+  var mx = 0, my = 0, tx = 0, ty = 0;                  // the brain leans a little towards the pointer
+  window.addEventListener('pointermove', function (e) {
+    tx = e.clientX / window.innerWidth - 0.5; ty = e.clientY / window.innerHeight - 0.5;
+  });
+
+  function dot(x, y, r, color) { ctx.fillStyle = color; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill(); }
+
   function draw(t) {
-    var ang = t * 0.00018 + 0.9, ca = Math.cos(ang), sa = Math.sin(ang), ct = Math.cos(0.22), st = Math.sin(0.22);
-    var size = Math.min(w, h) * 0.52;
+    mx += (tx - mx) * 0.04; my += (ty - my) * 0.04;
+    var ang = t * 0.00018 + 0.9 + mx * 0.6, tilt = 0.22 + my * 0.35;
+    var ca = Math.cos(ang), sa = Math.sin(ang), ct = Math.cos(tilt), st = Math.sin(tilt);
+    var size = Math.min(w, h) * 0.6;
     ctx.clearRect(0, 0, w, h);
+    ctx.globalCompositeOperation = 'lighter';          // overlapping light adds up, so dense parts glow
     for (var i = 0; i < pts.length; i++) {
       var p = pts[i], x = p[0] * ca + p[2] * sa, z = p[2] * ca - p[0] * sa;
       var y = p[1] * ct - z * st; z = p[1] * st + z * ct;
@@ -53,16 +72,23 @@
     ctx.lineWidth = 1;
     for (var k = 0; k < links.length; k++) {
       var a = proj[links[k][0]], b = proj[links[k][1]];
-      ctx.strokeStyle = 'rgba(25,68,224,' + (0.05 + 0.3 * (a[2] + b[2]) / 2).toFixed(3) + ')';
+      ctx.strokeStyle = 'rgba(96,140,255,' + (0.06 + 0.42 * (a[2] + b[2]) / 2).toFixed(3) + ')';
       ctx.beginPath(); ctx.moveTo(a[0], a[1]); ctx.lineTo(b[0], b[1]); ctx.stroke();
     }
     for (i = 0; i < pts.length; i++) {
-      var q = proj[i], pulse = Math.max(0, Math.sin(t * 0.0012 + pts[i][3] * 9)); // some points light up in turn
-      var glow = pulse > 0.96 ? (pulse - 0.96) * 25 : 0;
-      ctx.fillStyle = 'rgba(25,68,224,' + (0.18 + 0.6 * q[2]).toFixed(3) + ')';
-      ctx.beginPath(); ctx.arc(q[0], q[1], (0.7 + 1.5 * q[2]) * (1 + glow), 0, 6.283); ctx.fill();
-      if (glow) { ctx.fillStyle = 'rgba(25,68,224,' + (0.14 * glow).toFixed(3) + ')'; ctx.beginPath(); ctx.arc(q[0], q[1], 7 * q[2] + 3, 0, 6.283); ctx.fill(); }
+      var q = proj[i];
+      dot(q[0], q[1], 0.8 + 1.6 * q[2], 'rgba(150,185,255,' + (0.25 + 0.7 * q[2]).toFixed(3) + ')');
     }
+    for (k = 0; k < signals.length; k++) {
+      var g = signals[k];
+      if (!still) g.p += g.v;
+      if (g.p >= 1) { var opts = next[g.b]; g.a = g.b; g.b = opts[Math.floor(Math.random() * opts.length)]; g.p = 0; }
+      var A = proj[g.a], B = proj[g.b], sx = A[0] + (B[0] - A[0]) * g.p, sy = A[1] + (B[1] - A[1]) * g.p;
+      var depth = A[2] + (B[2] - A[2]) * g.p;
+      dot(sx, sy, 5 + 7 * depth, 'rgba(90,150,255,' + (0.10 + 0.14 * depth).toFixed(3) + ')');
+      dot(sx, sy, 1.4 + 1.6 * depth, 'rgba(220,235,255,' + (0.5 + 0.5 * depth).toFixed(3) + ')');
+    }
+    ctx.globalCompositeOperation = 'source-over';
   }
 
   var still = window.matchMedia('(prefers-reduced-motion: reduce)').matches, visible = true;
