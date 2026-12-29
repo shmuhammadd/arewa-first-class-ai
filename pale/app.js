@@ -47,7 +47,7 @@
     let photo;
     if (f.photo) {
       photo = el('img', 'photo');
-      photo.src = f.photo; photo.alt = 'Photo of ' + f.name; photo.loading = 'lazy';
+      photo.src = '../' + f.photo; photo.alt = 'Photo of ' + f.name; photo.loading = 'lazy';
     } else {
       photo = el('div', 'photo');
       photo.setAttribute('role', 'img');
