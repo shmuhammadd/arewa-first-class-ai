@@ -97,7 +97,7 @@ main > section:not(.hero) { padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) 0; border
 .band-plate { background: var(--band-plate); }
 .band-sand { background: var(--band-sand); }
 .band-sage { background: var(--band-sage); }
-#cohort, #mentors { background: var(--paper); }
+#cohort, #mentors, #contact { background: var(--paper); }
 .section-lede { color: var(--muted); max-width: 60ch; }
 .note { color: var(--muted); font-size: 0.94rem; margin-top: 1.25rem; }
 
