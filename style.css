@@ -70,9 +70,13 @@ p { margin: 0 0 1rem; }
 .site-header nav a { color: var(--ink); text-decoration: none; padding: 0.4rem 0; border-bottom: 2px solid transparent; }
 .site-header nav a:hover { border-bottom-color: var(--accent); }
 
+/* wide screens: the whole page grows with the window, so it looks the same on a big monitor as on a laptop */
+html { font-size: clamp(100%, 1.25vw, 175%); }
+
 /* hero: pale blue ground, soft colour patches, flowing lines */
 .hero {
   position: relative; isolation: isolate; overflow: hidden;
+  min-height: calc(100svh - 4.3rem); display: grid; align-content: center; /* fills the screen below the header */
   padding: clamp(4.5rem, 3rem + 8vw, 9rem) 0 clamp(3rem, 2rem + 4vw, 5rem);
   border-bottom: 1px solid var(--rule);
   background:
@@ -81,6 +85,7 @@ p { margin: 0 0 1rem; }
     radial-gradient(34rem 24rem at 4% 100%, #f5e5d3 0%, transparent 70%),
     var(--hero-base);
 }
+.hero > .wrap { width: 100%; }
 .hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url(img/flow.svg) center / cover no-repeat; }
 .hero h1 { font-size: clamp(2.2rem, 4.6vw, 4rem); font-weight: 500; line-height: 1.09; letter-spacing: -0.03em; max-width: 24ch; text-wrap: pretty; }
 .slashes { color: var(--accent); }
