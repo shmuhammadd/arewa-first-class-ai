@@ -1,6 +1,6 @@
-# Arewa First Class in AI
+# ArewaFirst
 
-The website for Arewa First Class in AI, a free one-year online mentorship in AI and natural language processing for first-class graduates from Northern Nigeria. This is a draft.
+The website for ArewaFirst, a free one-year online mentorship in AI and natural language processing for first-class graduates from Northern Nigeria. This is a draft.
 
 ## View it
 
