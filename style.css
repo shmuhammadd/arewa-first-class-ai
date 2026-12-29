@@ -162,7 +162,11 @@ img.photo { display: block; }
 .plain { margin: 0; padding: 0; list-style: none; }
 .plain li { padding: 0.65rem 0; border-top: 1px solid color-mix(in srgb, var(--ink) 22%, transparent); }
 .plain li:last-child { border-bottom: 1px solid color-mix(in srgb, var(--ink) 22%, transparent); }
-.table-h { margin: 3.25rem 0 1.1rem; }
+.table-h { margin: 3.25rem 0 0.9rem; font-size: 1.7rem; }
+.strip { display: flex; flex-wrap: wrap; gap: 0.5rem; margin: 0 0 1.5rem; }
+.strip span { font: 600 0.88rem var(--body); color: var(--ink); border: 1.5px solid var(--ink); padding: 0.3rem 0.8rem; }
+.leave { margin: 1.75rem 0 0; padding-left: 1.1rem; border-left: 3px solid var(--accent); font: 500 1.2rem/1.4 var(--display); max-width: 46ch; }
+.founder .cred { display: block; margin-top: 0.25rem; font-size: 0.9rem; color: var(--muted); }
 .phases { counter-reset: phase; list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(13.5rem, 1fr)); gap: 1rem; }
 .phases li { background: var(--paper); border: 1px solid var(--rule); padding: 1.4rem 1.4rem 1.25rem; display: flex; flex-direction: column; }
 .phases li::before { counter-increment: phase; content: counter(phase, decimal-leading-zero); font: 500 2.6rem/1 var(--display); letter-spacing: -0.04em; color: var(--accent); margin-bottom: 1.1rem; }
