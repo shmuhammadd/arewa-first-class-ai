@@ -86,7 +86,8 @@ html { font-size: clamp(100%, 1.25vw, 175%); }
     var(--hero-base);
 }
 .hero > .wrap { width: 100%; }
-.hero::before { content: ""; position: absolute; inset: 0; z-index: -1; background: url(img/flow.svg) center / cover no-repeat; }
+#brain { position: absolute; top: 0; right: 0; width: 46%; height: 100%; z-index: -1; }
+@media (max-width: 52rem) { #brain { width: 100%; opacity: 0.45; } }
 .hero h1 { font-size: clamp(2.2rem, 4.6vw, 4rem); font-weight: 500; line-height: 1.09; letter-spacing: -0.03em; max-width: 24ch; text-wrap: pretty; }
 .slashes { color: var(--accent); }
 .lede { font-size: clamp(1.08rem, 1rem + 0.4vw, 1.3rem); max-width: 46ch; margin: 1.5rem 0 0; color: var(--muted); }
