@@ -13,6 +13,7 @@ Open `index.html` in a browser. The site is plain HTML, CSS and JavaScript with 
 | A fellow's details | `data/cohort.js` |
 | A fellow's photo | Put the file in `img/fellows/`, then set `photo: 'img/fellows/name.jpg'` on that fellow in `data/cohort.js` |
 | Mentors and programme text | `index.html` |
+| A new blog post | Copy `blog/the-first-cohort.html`, change its text, then add an entry at the top of the list in `blog/index.html` |
 | Colours and layout | `style.css` |
 
 Boxes with a dashed border mark text that still has to be filled in: mentor affiliations and the contact email.

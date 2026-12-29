@@ -153,6 +153,17 @@ img.photo { display: block; }
 .phases .hand { margin: auto 0 0; padding-top: 0.8rem; border-top: 1px solid var(--rule); color: var(--muted); }
 .phases .hand span { display: block; font: italic 0.98rem var(--serif); color: var(--ink); }
 
+/* blog */
+.page-h { font-size: clamp(2.2rem, 1.6rem + 2.5vw, 3.4rem); margin-bottom: 1rem; }
+.posts { list-style: none; margin: 2rem 0 0; padding: 0; }
+.posts li { padding: 1.5rem 0; border-top: 1px solid var(--rule); }
+.posts h2 { font-size: 1.6rem; margin-bottom: 0.4rem; }
+.posts h2 a { color: var(--ink); text-decoration: none; }
+.posts h2 a:hover { color: var(--accent); }
+.posts .when, .post .when { font: italic 1.02rem var(--serif); color: var(--accent); margin-bottom: 0.4rem; }
+.post p { font-size: 1.1rem; }
+nav a[aria-current] { color: var(--accent); }
+
 /* founder */
 .founder { margin: 1.75rem 0 3rem; display: grid; grid-template-columns: minmax(12rem, 19rem) 1fr; gap: 2.5rem; align-items: center; }
 .founder img { width: 100%; height: auto; display: block; border: 2px solid var(--accent); box-shadow: 0 0 0 4px var(--ring); }
