@@ -86,7 +86,7 @@ p { margin: 0 0 1rem; }
 .slashes { color: var(--accent); }
 .lede { font-size: clamp(1.08rem, 1rem + 0.4vw, 1.3rem); max-width: 46ch; margin: 1.5rem 0 0; color: var(--muted); }
 .actions { display: flex; flex-wrap: wrap; gap: 0.9rem; margin: 2rem 0 0; }
-.facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); margin: 3.25rem 0 0; border-top: 1.5px solid var(--ink); max-width: 48rem; }
+.facts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 3.25rem 0 0; border-top: 1.5px solid var(--ink); max-width: 36rem; }
 .facts div { padding: 0.9rem 1rem 0 0; }
 .facts dt { font: italic 1rem var(--serif); color: var(--muted); }
 .facts dd { margin: 0.1rem 0 0; font: 600 1.35rem var(--display); letter-spacing: -0.02em; }
@@ -180,7 +180,6 @@ img.photo { display: block; }
 @media (max-width: 52rem) {
   .wrap { padding: 0 1.25rem; }
   .numbers-grid, .two-col { grid-template-columns: 1fr; gap: 2.5rem; }
-  .facts { grid-template-columns: 1fr 1fr; }
   .facts div { padding-bottom: 0.9rem; }
   .site-header nav { gap: 0.25rem 1.1rem; padding-bottom: 0.6rem; }
   .count { margin-left: 0; }
