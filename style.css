@@ -2,11 +2,11 @@
    Navy ink, cobalt accent, off-white ground, tinted bands. Outfit for headings, DM Sans for text. */
 
 :root {
-  --bg: #f6f7f2;
+  --bg: #f4f6fc;
   --paper: #ffffff;
   --ink: #0f2052;
   --muted: #3c4b75;
-  --rule: #d4dacd;
+  --rule: #d5dcee;
   --rule-ui: #687699;
   --accent: #1944e0;
   --accent-hover: #102fa8;
@@ -88,8 +88,8 @@ html { font-size: clamp(100%, 1.25vw, 175%); }
 .hero .slashes { color: #7da2ff; }
 .hero .lede { color: #c6d2ec; }
 .hero .btn { background: transparent; color: #fff; border-color: rgba(255, 255, 255, 0.55); }
-.hero .btn:hover { background: #fff; color: var(--ink); border-color: #fff; }
-.hero .btn-primary { background: #fff; color: var(--ink); border-color: #fff; }
+.hero .btn:hover { background: #fff; color: #081030; border-color: #fff; }
+.hero .btn-primary { background: #fff; color: #081030; border-color: #fff; }
 .hero .btn-primary:hover { background: var(--accent); color: #fff; border-color: var(--accent); }
 .hero h1, .hero .lede, .hero .actions { animation: rise 0.9s cubic-bezier(0.2, 0.7, 0.2, 1) both; }
 .hero .lede { animation-delay: 0.15s; }
@@ -123,7 +123,7 @@ main > section:not(.hero) { padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) 0; border
 .by-state h3 { font: italic 1.08rem var(--serif); letter-spacing: 0; color: var(--muted); margin-bottom: 0.75rem; }
 .bars { list-style: none; margin: 0; padding: 0; }
 .bars li { display: grid; grid-template-columns: 6.5rem 1fr 1.75rem; align-items: center; gap: 0.75rem; padding: 0.22rem 0; font-size: 0.96rem; }
-.bar-track { height: 0.55rem; background: #dfe6f6; }
+.bar-track { height: 0.55rem; background: var(--track, #dfe6f6); }
 .bar-fill { display: block; height: 100%; background: var(--accent); transition: width 0.9s cubic-bezier(0.2, 0.7, 0.2, 1); }
 .bar-n { text-align: right; font-variant-numeric: tabular-nums; color: var(--muted); }
 
@@ -228,3 +228,19 @@ img.photo { display: block; }
 .btn.soon { cursor: default; border-style: dashed; background: transparent; }
 .btn.soon:hover { background: transparent; color: var(--ink); }
 .btn.soon em { margin-left: 0.5rem; font: italic 1rem var(--serif); color: var(--muted); }
+
+/* Bands in the hero's own blues, so the page below the dark hero reads as one piece.
+   A dark band resets the colour variables, and everything inside it follows. */
+.band-dark {
+  --ink: #ffffff; --muted: #b9c6ea; --rule: rgba(255, 255, 255, 0.16); --rule-ui: #8fa0d0;
+  --accent: #8aaaff; --accent-hover: #b4c8ff; --track: rgba(255, 255, 255, 0.14);
+  color: var(--ink);
+  background: radial-gradient(40rem 26rem at 100% 0%, rgba(40, 92, 255, 0.22) 0%, transparent 70%), linear-gradient(180deg, #0b1b52 0%, #0a1740 100%);
+}
+main > section.band-dark { border-bottom-color: rgba(255, 255, 255, 0.1); }
+.band-blue { background: #e8edfd; }
+
+/* temporary: lets reviewers switch between the two designs */
+.versions { position: fixed; right: 1rem; bottom: 1rem; z-index: 30; margin: 0; display: flex; align-items: center; gap: 0.25rem; padding: 0.35rem 0.4rem 0.35rem 0.9rem; background: #fff; color: #0f2052; border: 1.5px solid #0f2052; font: 600 0.85rem var(--body); box-shadow: 0 10px 24px -12px rgba(8, 16, 48, 0.6); }
+.versions a { padding: 0.3rem 0.7rem; color: #0f2052; text-decoration: none; }
+.versions a[aria-current] { background: #0f2052; color: #fff; }
