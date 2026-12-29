@@ -223,3 +223,8 @@ img.photo { display: block; }
     .site-header nav { gap: 0.25rem 1.1rem; padding-bottom: 0.6rem; }
   .count { margin-left: 0; }
 }
+
+/* a button for something not open yet: shown, not clickable */
+.btn.soon { cursor: default; border-style: dashed; background: transparent; }
+.btn.soon:hover { background: transparent; color: var(--ink); }
+.btn.soon em { margin-left: 0.5rem; font: italic 1rem var(--serif); color: var(--muted); }
