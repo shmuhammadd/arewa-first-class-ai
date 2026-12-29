@@ -176,7 +176,7 @@ nav a[aria-current] { color: var(--accent); }
 .founder figcaption { display: flex; align-items: center; gap: 1.25rem; padding-top: 1.5rem; border-top: 1px solid var(--rule); }
 .founder img { width: 6rem; height: 6rem; flex: none; border-radius: 50%; object-fit: cover; border: 2px solid var(--accent); box-shadow: 0 0 0 4px var(--ring); }
 .founder strong { display: block; font: 600 1.2rem var(--display); }
-.founder .todo { margin: 0.4rem 0 0; }
+.founder .role { display: block; }
 @media (max-width: 52rem) { .founder { padding: 1.5rem; } .founder blockquote p { font-size: 1.2rem; } }
 
 /* mentors */
