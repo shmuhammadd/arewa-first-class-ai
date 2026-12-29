@@ -23,6 +23,7 @@ const COHORT = [
   {"name": "Aminu Ahmadu Dzara", "state": "Adamawa", "university": "Modibbo Adama University, Yola", "course": "Computer Science", "cgpa": "4.63", "scale": 5, "gender": "M", "photo": "img/fellows/aminu-ahmadu-dzara.jpg"},
   {"name": "Aondohemba Iorolun Emmanuel", "state": "Benue", "university": "Joseph Sarwuan Tarka University, Makurdi", "course": "Computer Science", "cgpa": "4.51", "scale": 5, "gender": "M", "photo": ""},
   {"name": "Auwal Abdullahi", "state": "Kano", "university": "Federal University Dutse", "course": "Physics", "cgpa": "4.70", "scale": 5, "gender": "M", "photo": ""},
+  {"name": "Auwalu Adamu", "state": "Jigawa", "university": "Ahmadu Bello University, Zaria", "course": "Mathematics", "cgpa": "4.67", "scale": 5, "gender": "M", "photo": "img/fellows/auwalu-adamu.jpg"},
   {"name": "Baqir Shuaibu Abubakar", "state": "Bauchi", "university": "Abubakar Tafawa Balewa University, Bauchi", "course": "Computer Science", "cgpa": "4.51", "scale": 5, "gender": "M", "photo": ""},
   {"name": "Barnabas Samson Duba", "state": "Plateau", "university": "Plateau State University, Bokkos", "course": "Computer Science", "cgpa": "3.56", "scale": 4, "gender": "M", "photo": "img/fellows/barnabas-samson-duba.jpg"},
   {"name": "Bello Bello Musa", "state": "Kano", "university": "Shobhit University, Meerut, India", "course": "Cyber Security and Forensics (M.Sc.)", "cgpa": "9.32", "scale": 10, "gender": "M", "photo": "img/fellows/bello-bello-musa.jpg"},
