@@ -152,7 +152,7 @@ main > section:not(.hero) { padding: clamp(3.5rem, 2.5rem + 4vw, 6rem) 0; border
   font: 600 1.1rem var(--display); letter-spacing: 0.01em;
   border: 2px solid var(--accent); box-shadow: 0 0 0 4px var(--ring);
 }
-img.photo { display: block; }
+img.photo { display: block; height: auto; }
 .fellow h3 { font-size: 1.12rem; letter-spacing: -0.02em; margin-bottom: 0.3rem; }
 .fellow p { margin: 0; font-size: 0.92rem; line-height: 1.45; }
 .fellow .course { font-weight: 500; }
@@ -208,6 +208,7 @@ img.photo { display: block; }
 .mentors h3 { font-size: 1.25rem; }
 .mentors p { margin: 0.2rem 0 0; }
 .mentors .links { margin-top: 0.4rem; font-size: 0.94rem; display: flex; gap: 1rem; }
+.mentors .links span { color: var(--muted); }
 .role { font: italic 1.08rem var(--serif); color: var(--accent); }
 .more h3 { color: var(--muted); font-weight: 500; }
 .more .role { color: var(--muted); }
