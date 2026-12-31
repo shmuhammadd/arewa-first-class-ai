@@ -207,6 +207,7 @@ img.photo { display: block; }
 .mentors .photo.empty { background: none; border-style: dashed; border-color: var(--rule-ui); box-shadow: none; }
 .mentors h3 { font-size: 1.25rem; }
 .mentors p { margin: 0.2rem 0 0; }
+.mentors .links { margin-top: 0.4rem; font-size: 0.94rem; display: flex; gap: 1rem; }
 .role { font: italic 1.08rem var(--serif); color: var(--accent); }
 .more h3 { color: var(--muted); font-weight: 500; }
 .more .role { color: var(--muted); }
